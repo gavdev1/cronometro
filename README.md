@@ -1,9 +1,3 @@
-¡Claro! Un buen `README.md` no solo explica qué hace el código, sino que ayuda a otros (o a ti mismo en el futuro) a entender cómo funciona la lógica detrás del cronómetro.
-
-Aquí tienes una propuesta completa y bien estructurada:
-
----
-
 # ⏱️ JavaScript Stopwatch
 
 Un cronómetro digital sencillo, preciso y funcional construido con **Vanilla JavaScript**, HTML5 y CSS3. Este proyecto demuestra el manejo del DOM, el uso de intervalos de tiempo y la lógica de cálculo de unidades temporales.
